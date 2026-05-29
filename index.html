@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI-Powered Resume Builder</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+</head>
+<body>
+
+<header class="header">
+    <h1>AI-Powered Resume Builder</h1>
+    <p>Create Professional Resumes in Minutes</p>
+</header>
+
+<div class="container">
+
+    <!-- Form Section -->
+    <div class="form-section">
+
+        <h2>Enter Your Details</h2>
+
+        <input type="file" id="photo">
+
+        <input type="text" id="name" placeholder="Full Name">
+
+        <input type="email" id="email" placeholder="Email Address">
+
+        <input type="text" id="phone" placeholder="Phone Number">
+
+        <textarea id="education"
+        placeholder="Education Details"></textarea>
+
+        <textarea id="skills"
+        placeholder="Skills (Python, HTML, CSS, JavaScript)"></textarea>
+
+        <textarea id="projects"
+        placeholder="Projects"></textarea>
+
+        <textarea id="certifications"
+        placeholder="Certifications"></textarea>
+
+        <button onclick="generateSummary()">
+            Generate AI Summary
+        </button>
+
+        <textarea id="summary"
+        placeholder="Professional Summary"></textarea>
+
+        <h3>Select Template</h3>
+
+        <button onclick="changeTemplate('blue')">
+            Blue Professional
+        </button>
+
+        <button onclick="changeTemplate('dark')">
+            Dark Modern
+        </button>
+
+        <button id="downloadBtn">
+            Download Resume PDF
+        </button>
+
+    </div>
+
+    <!-- Resume Preview -->
+    <div class="preview-section">
+
+        <h2>Resume Preview</h2>
+
+        <div class="resume-box blue-theme"
+        id="resumeBox">
+
+            <div class="photo-container">
+                <img id="previewPhoto"
+                src="https://via.placeholder.com/120"
+                alt="Profile Photo">
+            </div>
+
+            <h1 id="previewName">
+                Your Name
+            </h1>
+
+            <p id="previewEmail">
+                Email Address
+            </p>
+
+            <p id="previewPhone">
+                Phone Number
+            </p>
+
+            <hr>
+
+            <h3>Professional Summary</h3>
+            <p id="previewSummary"></p>
+
+            <h3>Education</h3>
+            <p id="previewEducation"></p>
+
+            <h3>Skills</h3>
+            <div id="previewSkills"
+            class="skills-container"></div>
+
+            <h3>Projects</h3>
+            <p id="previewProjects"></p>
+
+            <h3>Certifications</h3>
+            <p id="previewCertifications"></p>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
